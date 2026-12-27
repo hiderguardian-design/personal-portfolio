@@ -1,3 +1,7 @@
 # Hider 个人网站
 
-静态离线个人网站，包含主页、PixCollect 个人画廊和宇宙趣事专题。打开 `index.html` 即可浏览。
+正式线上站点已发布于：
+
+**https://hiderguardian-design.github.io/**
+
+主页、个人画廊（`gallery.html`）和宇宙趣事专题（`cosmos.html`）都在这个个人站点仓库中。本仓库 `hiderguardian-design/personal-portfolio` 仅保留为早期发布尝试，不是正式的 Pages 站点。
